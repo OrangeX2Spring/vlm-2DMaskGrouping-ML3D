@@ -1,0 +1,34 @@
+# Core dependencies
+numpy>=1.21.0
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.5.0
+pillow>=9.0.0
+tqdm>=4.60.0
+scipy>=1.7.0
+
+# Data handling
+plyfile>=0.7.0
+trimesh>=3.10.0
+imageio>=2.9.0
+
+# PyTorch3D for rendering (requires special installation)
+# pip install pytorch3d -f https://dl.fbaipublicfiles.com/pytorch3d/packaging/wheels/py310_cu118_pyt201/download.html
+# Or build from source: https://github.com/facebookresearch/pytorch3d
+
+# VLM Model dependencies (Milestone 3)
+transformers>=4.51.0
+# qwen-vl-utils  # For Qwen-VL image processing
+
+# LoRA fine-tuning
+peft>=0.7.0
+
+# Optional: Quantization for memory efficiency
+# bitsandbytes>=0.41.0  # Only for CUDA, not macOS
+
+# Evaluation metrics
+scikit-learn>=1.0.0
+
+# Visualization (optional)
+matplotlib>=3.5.0
+seaborn>=0.11.0
