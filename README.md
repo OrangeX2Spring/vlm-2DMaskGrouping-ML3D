@@ -1,7 +1,8 @@
 # VLM 2D Mask Grouping
 
 Fine-tune Vision Language Models (Qwen-VL) to group 2D instance masks from multi-view images into consistent 3D object instances.
-
+## Poster
+[View Poster](docs/poster.pdf)
 ## Overview
 
 This project implements a complete pipeline for 3D instance segmentation from multi-view 2D masks:
